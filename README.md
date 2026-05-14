@@ -1,8 +1,8 @@
-## Hi there 👋
+## Meow.
 
-**chara-xo/chara-xo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**chara-xo/chara-xo** is a ✨ _special_ ✨ repository becuase I'm ✨ _special._ ✨
 
-Here are some ideas to get you started:
+Here are some ideas to get me started:
 
 - 🔭 I’m currently working on becoming a psychologist.
 - 🌱 I’m currently learning python.
